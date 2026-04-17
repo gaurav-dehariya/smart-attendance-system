@@ -1,0 +1,8 @@
+Artificial Intelligence is a branch of computer science that builds systems able to perform tasks that normally require human intelligence.
+
+Machine Learning is a part of Artificial Intelligence where computers learn patterns from data and use those patterns to make predictions.
+
+Face recognition systems compare numerical face embeddings. If the distance between two embeddings is small enough, the faces are treated as a match.
+
+Retrieval Augmented Generation, or RAG, first retrieves relevant document chunks and then answers using only that retrieved context.
+

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+uploads/
+vector_store/
+.DS_Store
+
